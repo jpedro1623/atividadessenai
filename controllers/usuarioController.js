@@ -18,3 +18,15 @@ export const adicionar = async (req, res) => {
     }
 };
 
+export const listar = async (req, res) => {
+    try{
+        const usuarios = await Usuario.findAll();
+        res.json(usuarios);
+
+    }catch(erro){
+        res.status(500).json({
+            mensagem: 'Erro ao listar usuarios'
+        });
+    }
+};
+
