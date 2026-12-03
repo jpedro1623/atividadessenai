@@ -9,7 +9,7 @@ import {excluir} from '../controllers/clienteController.js';
 const rotas = express.Router();
 
 rotas.post('/add', adicionar);
-rotas.get('list', listar);
+rotas.get('/list', listar);
 rotas.get('/buscarId', buscarPorId);
 rotas.put('/atualizar', atualizar);
 rotas.delete('/excluir', excluir);
